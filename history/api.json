@@ -89878,5 +89878,11 @@
     "status": "down",
     "code": 403,
     "responseTime": 395
+  },
+  {
+    "timestamp": "2026-11-28T17:33:16.739Z",
+    "status": "down",
+    "code": 403,
+    "responseTime": 691
   }
 ]
