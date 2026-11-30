@@ -90784,5 +90784,11 @@
     "status": "down",
     "code": 403,
     "responseTime": 417
+  },
+  {
+    "timestamp": "2026-11-30T09:24:15.421Z",
+    "status": "down",
+    "code": 403,
+    "responseTime": 392
   }
 ]
