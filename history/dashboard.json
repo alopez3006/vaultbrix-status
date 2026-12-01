@@ -91366,5 +91366,11 @@
     "status": "down",
     "code": 403,
     "responseTime": 387
+  },
+  {
+    "timestamp": "2026-12-01T12:12:53.939Z",
+    "status": "down",
+    "code": 403,
+    "responseTime": 612
   }
 ]
