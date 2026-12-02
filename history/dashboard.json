@@ -91792,5 +91792,11 @@
     "status": "down",
     "code": 403,
     "responseTime": 631
+  },
+  {
+    "timestamp": "2026-12-02T08:52:24.226Z",
+    "status": "down",
+    "code": 403,
+    "responseTime": 836
   }
 ]
