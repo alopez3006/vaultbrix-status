@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T03:45:42.727Z",
+  "lastUpdated": "2026-12-02T04:09:54.916Z",
   "overall": "degraded",
   "services": [
     {
@@ -7,7 +7,7 @@
       "url": "https://api.vaultbrix.com/health",
       "status": "down",
       "code": 403,
-      "responseTime": 475,
+      "responseTime": 686,
       "uptime": 66.93,
       "avgResponseTime": 688
     },
@@ -16,7 +16,7 @@
       "url": "https://app.vaultbrix.com",
       "status": "down",
       "code": 403,
-      "responseTime": 356,
+      "responseTime": 680,
       "uptime": 66.95,
       "avgResponseTime": 643
     },
@@ -25,7 +25,7 @@
       "url": "https://vaultbrix.com",
       "status": "up",
       "code": 200,
-      "responseTime": 448,
+      "responseTime": 615,
       "uptime": 99.84,
       "avgResponseTime": 623
     },
@@ -34,7 +34,7 @@
       "url": "https://api.vaultbrix.com/v1/auth/health",
       "status": "down",
       "code": 403,
-      "responseTime": 270,
+      "responseTime": 618,
       "uptime": 66.96,
       "avgResponseTime": 563
     }
