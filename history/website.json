@@ -93526,5 +93526,11 @@
     "status": "up",
     "code": 200,
     "responseTime": 403
+  },
+  {
+    "timestamp": "2026-12-05T13:33:26.077Z",
+    "status": "up",
+    "code": 200,
+    "responseTime": 422
   }
 ]
