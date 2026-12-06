@@ -94060,5 +94060,11 @@
     "status": "down",
     "code": 403,
     "responseTime": 1058
+  },
+  {
+    "timestamp": "2026-12-06T12:22:09.105Z",
+    "status": "down",
+    "code": 403,
+    "responseTime": 627
   }
 ]
