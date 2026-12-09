@@ -95680,5 +95680,11 @@
     "status": "down",
     "code": 403,
     "responseTime": 478
+  },
+  {
+    "timestamp": "2026-12-09T10:22:17.233Z",
+    "status": "down",
+    "code": 403,
+    "responseTime": 689
   }
 ]
