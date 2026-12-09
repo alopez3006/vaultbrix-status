@@ -1,12 +1,6 @@
 {
   "api": [
     {
-      "timestamp": "2026-12-06T18:33:19.846Z",
-      "status": "down",
-      "code": 403,
-      "responseTime": 788
-    },
-    {
       "timestamp": "2026-12-06T18:47:40.507Z",
       "status": "down",
       "code": 403,
@@ -1727,15 +1721,15 @@
       "status": "down",
       "code": 403,
       "responseTime": 526
+    },
+    {
+      "timestamp": "2026-12-09T21:19:22.472Z",
+      "status": "down",
+      "code": 403,
+      "responseTime": 595
     }
   ],
   "dashboard": [
-    {
-      "timestamp": "2026-12-06T18:33:20.272Z",
-      "status": "down",
-      "code": 403,
-      "responseTime": 373
-    },
     {
       "timestamp": "2026-12-06T18:47:40.947Z",
       "status": "down",
@@ -3457,15 +3451,15 @@
       "status": "down",
       "code": 403,
       "responseTime": 407
+    },
+    {
+      "timestamp": "2026-12-09T21:19:23.736Z",
+      "status": "down",
+      "code": 403,
+      "responseTime": 1210
     }
   ],
   "website": [
-    {
-      "timestamp": "2026-12-06T18:33:20.696Z",
-      "status": "up",
-      "code": 200,
-      "responseTime": 390
-    },
     {
       "timestamp": "2026-12-06T18:47:41.378Z",
       "status": "up",
@@ -5187,15 +5181,15 @@
       "status": "up",
       "code": 200,
       "responseTime": 536
+    },
+    {
+      "timestamp": "2026-12-09T21:19:24.470Z",
+      "status": "up",
+      "code": 200,
+      "responseTime": 699
     }
   ],
   "auth-service": [
-    {
-      "timestamp": "2026-12-06T18:33:21.132Z",
-      "status": "down",
-      "code": 403,
-      "responseTime": 399
-    },
     {
       "timestamp": "2026-12-06T18:47:41.780Z",
       "status": "down",
@@ -6917,6 +6911,12 @@
       "status": "down",
       "code": 403,
       "responseTime": 494
+    },
+    {
+      "timestamp": "2026-12-09T21:19:25.051Z",
+      "status": "down",
+      "code": 403,
+      "responseTime": 543
     }
   ],
   "incidents": [
