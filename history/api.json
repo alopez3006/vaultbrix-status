@@ -95866,5 +95866,11 @@
     "status": "down",
     "code": 403,
     "responseTime": 520
+  },
+  {
+    "timestamp": "2026-12-09T18:21:56.048Z",
+    "status": "down",
+    "code": 403,
+    "responseTime": 783
   }
 ]
