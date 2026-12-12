@@ -1,12 +1,6 @@
 {
   "api": [
     {
-      "timestamp": "2026-12-08T09:33:30.774Z",
-      "status": "down",
-      "code": 403,
-      "responseTime": 567
-    },
-    {
       "timestamp": "2026-12-08T09:47:52.529Z",
       "status": "down",
       "code": 403,
@@ -1727,15 +1721,15 @@
       "status": "down",
       "code": 403,
       "responseTime": 642
+    },
+    {
+      "timestamp": "2026-12-12T18:08:04.476Z",
+      "status": "down",
+      "code": 403,
+      "responseTime": 525
     }
   ],
   "dashboard": [
-    {
-      "timestamp": "2026-12-08T09:33:31.473Z",
-      "status": "down",
-      "code": 403,
-      "responseTime": 657
-    },
     {
       "timestamp": "2026-12-08T09:47:53.211Z",
       "status": "down",
@@ -3457,15 +3451,15 @@
       "status": "down",
       "code": 403,
       "responseTime": 504
+    },
+    {
+      "timestamp": "2026-12-12T18:08:05.032Z",
+      "status": "down",
+      "code": 403,
+      "responseTime": 512
     }
   ],
   "website": [
-    {
-      "timestamp": "2026-12-08T09:33:32.186Z",
-      "status": "up",
-      "code": 200,
-      "responseTime": 685
-    },
     {
       "timestamp": "2026-12-08T09:47:53.897Z",
       "status": "up",
@@ -5187,15 +5181,15 @@
       "status": "up",
       "code": 200,
       "responseTime": 943
+    },
+    {
+      "timestamp": "2026-12-12T18:08:05.530Z",
+      "status": "up",
+      "code": 200,
+      "responseTime": 470
     }
   ],
   "auth-service": [
-    {
-      "timestamp": "2026-12-08T09:33:32.598Z",
-      "status": "down",
-      "code": 403,
-      "responseTime": 384
-    },
     {
       "timestamp": "2026-12-08T09:47:54.548Z",
       "status": "down",
@@ -6917,6 +6911,12 @@
       "status": "down",
       "code": 403,
       "responseTime": 495
+    },
+    {
+      "timestamp": "2026-12-12T18:08:06.115Z",
+      "status": "down",
+      "code": 403,
+      "responseTime": 510
     }
   ],
   "incidents": [
@@ -19103,6 +19103,11 @@
           "timestamp": "2026-12-12T17:17:57.047Z",
           "status": "monitoring",
           "message": "Still monitoring. Response time: 976ms"
+        },
+        {
+          "timestamp": "2026-12-12T18:08:06.131Z",
+          "status": "monitoring",
+          "message": "Still monitoring. Response time: 510ms"
         }
       ]
     },
@@ -31268,6 +31273,11 @@
           "timestamp": "2026-12-12T17:17:55.163Z",
           "status": "monitoring",
           "message": "Still monitoring. Response time: 844ms"
+        },
+        {
+          "timestamp": "2026-12-12T18:08:05.048Z",
+          "status": "monitoring",
+          "message": "Still monitoring. Response time: 512ms"
         }
       ]
     },
@@ -43438,6 +43448,11 @@
           "timestamp": "2026-12-12T17:17:54.295Z",
           "status": "monitoring",
           "message": "Still monitoring. Response time: 882ms"
+        },
+        {
+          "timestamp": "2026-12-12T18:08:04.509Z",
+          "status": "monitoring",
+          "message": "Still monitoring. Response time: 525ms"
         }
       ]
     },
